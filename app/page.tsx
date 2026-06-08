@@ -37,40 +37,36 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   const services = [
-    { title: "Sofa Cleaning", link: "/services/sofa-cleaning" },
-    { title: "House Cleaning", link: "/services/house-cleaning" },
-    { title: "Cabro Cleaning", link: "/services/cabro-cleaning" },
-    { title: "Carpet Cleaning", link: "/services/carpet-cleaning" },
+  { title: "Sofa Cleaning", link: "/services/sofa-cleaning" },
+  { title: "House Cleaning", link: "/services/house-cleaning" },
 
-    { title: "Vehicle Interior Cleaning", link: "/vehicle-interior-cleaning" },
-    { title: "Terrazzo Cleaning", link: "/services/terrazzo-cleaning" },
+  // FIXED STRUCTURE (matches your actual folders)
+  { title: "Cabro Cleaning", link: "/services/cabro-cleaning" },
+  { title: "Carpet Cleaning", link: "/services/carpet-cleaning" },
 
-    { title: "Window Cleaning", link: "/services/window-cleaning" },
-    { title: "Tile Cleaning", link: "/tile-cleaning" },
+  { title: "Vehicle Interior Cleaning", link: "/vehicle-interior-cleaning" },
+  { title: "Terrazzo Cleaning", link: "/terrazzo-cleaning" },
 
-    { title: "Mattress Cleaning", link: "/services/mattress-cleaning" },
-    { title: "Post Construction Cleaning", link: "/services/post-construction-cleaning" },
+  { title: "Tile Cleaning", link: "/tile-cleaning" },
 
-    { title: "School Cleaning", link: "/commercial/school-cleaning" },
-    { title: "Office Cleaning", link: "/commercial/office-cleaning" },
-    { title: "Janitorial Cleaning", link: "/commercial/janitorial-cleaning" },
+  { title: "Fumigation Services", link: "/fumigation" },
 
-    { title: "Fumigation Services", link: "/fumigation" },
+  { title: "School Cleaning", link: "/commercial/school-cleaning" },
+  { title: "Office Cleaning", link: "/commercial/office-cleaning" },
+  { title: "Janitorial Cleaning", link: "/commercial/janitorial-cleaning" },
 
-    { title: "Cabro Installation", link: "/renovation/cabro-installation" },
-
-    { title: "Cabro Repainting", link: "/renovation/cabro-repainting" },
-
-    { title: "House Painting", link: "/renovation/house-painting" },
-  ];
+  { title: "Cabro Installation", link: "/renovation/cabro-installation" },
+  { title: "Cabro Repainting", link: "/renovation/cabro-repainting" },
+  { title: "House Painting", link: "/renovation/house-painting" },
+];
 
   const areas = [
     "Roysambu",
     "Kahawa West",
-    "Zimmerman",
-    "Githurai",
+    "Runda",
+    "karen",
     "Ruiru",
-    "Juja",
+    "thika",
     "Kilimani",
     "Westlands",
     "Kasarani",
