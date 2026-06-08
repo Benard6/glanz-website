@@ -11,39 +11,52 @@ export const metadata: Metadata = {
   title:
     "Cabro Cleaning Services in Nairobi | Driveway & Compound Restoration Kenya",
   description:
-    "Professional cabro cleaning in Nairobi, Kiambu & Thika. We remove red soil stains, black marks, algae, cement residue and restore paving to a clean finish.",
+    "Professional cabro cleaning in Nairobi, Kiambu, Ruiru & Thika. We remove red soil stains, black marks, algae, oil stains and restore paving blocks to a clean finish.",
   keywords:
-    "cabro cleaning Nairobi, driveway cleaning Kenya, cabro restoration Nairobi, compound cleaning Kenya, paving block cleaning Nairobi, best cabro cleaning Nairobi, professional cabro cleaning company Nairobi",
+    "cabro cleaning Nairobi, cabro cleaning Ruiru, cabro cleaning Thika, driveway cleaning Kenya, cabro restoration Nairobi, compound cleaning Kenya, paving block cleaning Nairobi, best cabro cleaning Nairobi, professional cabro cleaning company Kenya",
 };
 
 export default function CabroCleaningPage() {
   const pricingRows = [
     {
       item: "Basic cabro cleaning",
-      pricing: "From KES 70 per sqm",
-      details: "Suitable for normal dirt, dust, and general surface cleaning.",
+      pricing: "From KES 79 per sqm (80 sqm+)",
+      details:
+        "Ideal for normal dirt and dust. Minimum charge applies for smaller areas.",
     },
     {
       item: "Red soil / stubborn stain removal",
-      pricing: "From KES 80–95 per sqm",
+      pricing: "From KES 85 per sqm (100 sqm+)",
       details:
-        "Depends on severity of stains, chemical use, and labor required.",
+        "For cabro with red soil buildup and deep stains. Pricing depends on stain severity.",
+    },
+    {
+      item: "Gray cabro (black stains / algae)",
+      pricing: "From KES 95 per sqm (100 sqm+)",
+      details:
+        "For ordinary gray cabro with black stains and heavy discoloration.",
+    },
+    {
+      item: "Minimum service charge",
+      pricing: "KES 8,500",
+      details:
+        "Applies to jobs below standard sqm thresholds. Covers transport, setup, and labor.",
     },
     {
       item: "Cabro repainting",
-      pricing: "Call for assessment",
+      pricing: "From KES 120 per sqm",
       details:
-        "Depends on surface condition, color choice, and materials used.",
+        "Enhances color and restores appearance. Final quote after assessment.",
     },
     {
       item: "Cabro sealing / protection",
-      pricing: "Call for assessment",
+      pricing: "From KES 120 per sqm",
       details:
-        "Clear protective coating to prevent future staining and fading.",
+        "Protective coating to prevent future staining and fading.",
     },
     {
       item: "Large compounds / estates",
-      pricing: "Custom quote",
+      pricing: "Discounted rates",
       details: "Best priced after site assessment and measurement.",
     },
   ];
@@ -61,7 +74,6 @@ export default function CabroCleaningPage() {
       <Navbar />
 
       <main className="bg-white text-slate-900">
-
         {/* HERO */}
         <section className="mx-auto max-w-7xl px-6 py-16 lg:px-8 lg:py-24">
           <SectionHeader
@@ -70,7 +82,6 @@ export default function CabroCleaningPage() {
             description="We clean and restore dirty cabro surfaces for compounds, driveways, parking areas, and commercial spaces using professional equipment and eco-friendly methods."
           />
 
-          {/* IMAGE GRID */}
           <div className="mt-12 grid gap-6 md:grid-cols-3 lg:grid-cols-5">
             {images.map((src, i) => (
               <div
@@ -94,23 +105,19 @@ export default function CabroCleaningPage() {
           <div className="grid gap-10 lg:grid-cols-2 text-lg text-slate-600">
             <div className="space-y-5">
               <p>
-                We provide professional cabro cleaning services in Nairobi and
-                surrounding areas, restoring dirty and stained paving blocks.
-                Clients often search for <strong>best cabro cleaning Nairobi</strong> and
-                <strong> professional cabro cleaning company</strong> — and that is exactly what we deliver.
+                We offer professional cabro cleaning services in Nairobi, Kiambu,
+                Ruiru, Thika, and surrounding areas. We remove dirt, stains,
+                algae, oil marks and restore your cabro to a clean finish.
               </p>
 
               <p>
                 Our service removes red soil stains, algae, oil marks, cement
-                residue, and deep dirt buildup. Many customers looking for
-                <strong> affordable cleaning services Nairobi</strong> and
-                <strong> reliable cleaning company Kenya</strong> choose us for consistent results.
+                residue, and deep dirt buildup.
               </p>
 
               <p>
                 Ideal for homes, apartments, estates, parking lots, and
-                commercial properties. We are trusted for both residential and
-                <strong> commercial cleaning contractors Kenya</strong> work.
+                commercial properties.
               </p>
             </div>
 
@@ -131,34 +138,48 @@ export default function CabroCleaningPage() {
         {/* PRICING */}
         <PricingTable
           title="Cabro Cleaning Pricing Guide"
-          note="Final price depends on condition, stain type, and area size."
+          note="From KES 79/sqm. Minimum charge KES 8,500 applies. Final price depends on stain type, area size, and location."
           rows={pricingRows}
         />
 
-        {/* SEO KEYWORDS SECTION (IMPORTANT FOR GOOGLE) */}
+        {/* PRICING EXPLANATION */}
+        <section className="mx-auto max-w-7xl px-6 lg:px-8 pb-16">
+          <div className="bg-slate-50 border rounded-2xl p-6 text-slate-700">
+            <h3 className="text-xl font-semibold mb-3">
+              How Our Pricing Works
+            </h3>
+
+            <p className="mb-3">
+              Our pricing depends on area size, stain type, and surface condition.
+            </p>
+
+            <ul className="space-y-2 mb-4">
+              <li>• Size of the area (sqm)</li>
+              <li>• Type of stains (red soil, oil, algae, cement)</li>
+              <li>• Accessibility and distance</li>
+              <li>• Level of dirt buildup</li>
+            </ul>
+
+            <p className="font-medium">
+              Send photos on WhatsApp for a fast and accurate quote.
+            </p>
+          </div>
+        </section>
+
+        {/* SEO SECTION */}
         <section className="bg-slate-50 py-16">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <h2 className="text-2xl font-bold mb-4">
               People Search For Cabro Cleaning Services Like This
             </h2>
 
-            <p className="text-slate-600 mb-6">
-              Our clients find us using different search terms such as:
-            </p>
-
             <div className="grid md:grid-cols-2 gap-3 text-slate-700">
-              <p>• best cleaning services in Nairobi</p>
-              <p>• best cabro cleaning company near me</p>
-              <p>• professional cabro cleaning Nairobi</p>
+              <p>• cabro cleaning Nairobi</p>
+              <p>• cabro cleaning Ruiru</p>
+              <p>• cabro cleaning Thika</p>
+              <p>• driveway cleaning near me</p>
+              <p>• best cabro cleaning company Nairobi</p>
               <p>• affordable cabro cleaning Kenya</p>
-              <p>• cleaning services near me</p>
-              <p>• top cleaning company in Nairobi</p>
-              <p>• reliable cleaning company Kenya</p>
-              <p>• how to clean cabro stains</p>
-              <p>• remove oil stains from cabro</p>
-              <p>• post construction cleaning Nairobi</p>
-              <p>• cleaning contractors Kenya</p>
-              <p>• janitorial services Nairobi</p>
             </div>
           </div>
         </section>
@@ -175,14 +196,13 @@ export default function CabroCleaningPage() {
             </p>
 
             <a
-              href="https://wa.me/254759993502"
+              href="https://wa.me/254759993502?text=Hello%20Glanz%20I%20need%20cabro%20cleaning%20quote"
               className="mt-6 inline-block rounded-xl bg-white px-6 py-4 text-slate-900 font-semibold"
             >
               Get Quote on WhatsApp
             </a>
           </div>
         </section>
-
       </main>
 
       <WhatsappFloat />
