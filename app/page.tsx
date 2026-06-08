@@ -41,21 +41,26 @@ export default function HomePage() {
     { title: "House Cleaning", link: "/services/house-cleaning" },
     { title: "Cabro Cleaning", link: "/services/cabro-cleaning" },
     { title: "Carpet Cleaning", link: "/services/carpet-cleaning" },
-    { title: "Vehicle Interior Cleaning", link: "/services/vehicle-interior-cleaning" },
+
+    { title: "Vehicle Interior Cleaning", link: "/vehicle-interior-cleaning" },
     { title: "Terrazzo Cleaning", link: "/services/terrazzo-cleaning" },
+
     { title: "Window Cleaning", link: "/services/window-cleaning" },
-    { title: "Tile Cleaning", link: "/services/tile-cleaning" },
+    { title: "Tile Cleaning", link: "/tile-cleaning" },
+
     { title: "Mattress Cleaning", link: "/services/mattress-cleaning" },
     { title: "Post Construction Cleaning", link: "/services/post-construction-cleaning" },
 
-    // ✅ ADDED FIX
     { title: "School Cleaning", link: "/commercial/school-cleaning" },
-
     { title: "Office Cleaning", link: "/commercial/office-cleaning" },
     { title: "Janitorial Cleaning", link: "/commercial/janitorial-cleaning" },
-    { title: "Fumigation Services", link: "/services/fumigation" },
+
+    { title: "Fumigation Services", link: "/fumigation" },
+
     { title: "Cabro Installation", link: "/renovation/cabro-installation" },
+
     { title: "Cabro Repainting", link: "/renovation/cabro-repainting" },
+
     { title: "House Painting", link: "/renovation/house-painting" },
   ];
 
@@ -112,11 +117,9 @@ export default function HomePage() {
       <Navbar />
 
       <main className="bg-white text-slate-900">
-
         {/* HERO */}
         <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2 items-center">
-
             <div>
               <h1 className="text-4xl font-bold sm:text-5xl lg:text-6xl">
                 Cleaning & Renovation Services in Nairobi
@@ -153,14 +156,12 @@ export default function HomePage() {
                 className="rounded-2xl object-cover shadow-lg"
               />
             </div>
-
           </div>
         </section>
 
         {/* SERVICES */}
         <section className="bg-slate-50 py-16">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
-
             <h2 className="text-3xl font-bold">Our Services</h2>
 
             <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -175,14 +176,12 @@ export default function HomePage() {
                 </a>
               ))}
             </div>
-
           </div>
         </section>
 
         {/* AREAS */}
         <section className="bg-white py-16">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
-
             <h2 className="text-3xl font-bold">
               Areas We Serve in Nairobi & Kiambu
             </h2>
@@ -197,10 +196,8 @@ export default function HomePage() {
                 </span>
               ))}
             </div>
-
           </div>
         </section>
-
       </main>
 
       <WhatsappFloat />
