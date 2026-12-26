@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 
-import Navbar from "../../components/Navbar";
-import Footer from "../../components/Footer";
-import WhatsappFloat from "../../components/WhatsappFloat";
-import SectionHeader from "../../components/SectionHeader";
-import PricingTable from "../../components/PricingTable";
+import Navbar from "../../../components/Navbar";
+import Footer from "../../../components/Footer";
+import WhatsappFloat from "../../../components/WhatsappFloat";
+import SectionHeader from "../../../components/SectionHeader";
+import PricingTable from "../../../components/PricingTable";
 
 export const metadata: Metadata = {
   title:
