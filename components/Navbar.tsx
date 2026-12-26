@@ -26,6 +26,7 @@ export default function Navbar() {
     { name: "Carpet Cleaning", href: "/services/carpet-cleaning" },
     { name: "House Cleaning", href: "/services/house-cleaning" },
     { name: "Cabro Cleaning", href: "/services/cabro-cleaning" },
+    { name: "Cabro Installation", href: "/cabro-installation" },
     { name: "Office Cleaning", href: "/commercial/office-cleaning" },
     { name: "Post Construction", href: "/post-construction-cleaning" },
     { name: "Window Cleaning", href: "/window-cleaning" },
@@ -51,10 +52,11 @@ export default function Navbar() {
         <a href="/" onClick={closeAll} className="flex items-center gap-3">
 
           <Image
-            src="/images/hero/Logo/glanz_facility_services_logo-removebg-preview.png"
+            src="/images/hero/Logo/GLANZ%20FACILITY.png"
             alt="Glanz Facility Services"
             width={65}
             height={65}
+            style={{ height: "auto" }}
           />
 
           <div>
@@ -69,14 +71,17 @@ export default function Navbar() {
         </a>
 
         {/* DESKTOP MENU */}
-        <nav className="hidden md:flex items-center gap-8 text-slate-800 font-medium">
+        <nav className="hidden lg:flex items-center gap-6 text-slate-800 font-medium">
 
           <a href="/" className="hover:text-blue-600 transition">Home</a>
 
           {/* CLEANING */}
           <div className="relative">
             <button
-              onClick={() => toggleMenu("cleaning")}
+              onClick={(e) => {
+                e.stopPropagation();
+                toggleMenu("cleaning");
+              }}
               onMouseEnter={() => setActiveMenu("cleaning")}
               className="flex items-center gap-1 hover:text-blue-600 transition"
             >
@@ -106,7 +111,10 @@ export default function Navbar() {
           {/* FUMIGATION */}
           <div className="relative">
             <button
-              onClick={() => toggleMenu("fumigation")}
+              onClick={(e) => {
+                e.stopPropagation();
+                toggleMenu("fumigation");
+              }}
               onMouseEnter={() => setActiveMenu("fumigation")}
               className="flex items-center gap-1 hover:text-blue-600 transition"
             >
@@ -133,6 +141,7 @@ export default function Navbar() {
             )}
           </div>
 
+          <a href="/landscaping" className="hover:text-blue-600 transition">Landscaping</a>
           <a href="/blog" className="hover:text-blue-600 transition">Blog</a>
           <a href="/gallery" className="hover:text-blue-600 transition">Gallery</a>
           <a href="/contact" className="hover:text-blue-600 transition">Contact</a>
@@ -144,14 +153,14 @@ export default function Navbar() {
 
           <a
             href="https://wa.me/254759993502"
-            className="hidden md:block bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-xl text-sm font-semibold transition"
+            className="hidden lg:block bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-xl text-sm font-semibold transition"
           >
             WhatsApp
           </a>
 
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="md:hidden border px-3 py-2 rounded-lg"
+            className="lg:hidden border px-3 py-2 rounded-lg"
           >
             Menu
           </button>
@@ -162,35 +171,40 @@ export default function Navbar() {
 
       {/* MOBILE */}
       {mobileOpen && (
-        <div className="md:hidden border-t bg-white p-4 space-y-3">
+        <div className="lg:hidden border-t bg-white p-4 flex flex-col gap-3">
 
-          <a href="/" onClick={closeAll}>Home</a>
+          <a href="/" onClick={closeAll} className="block py-2 font-medium">Home</a>
 
           <details>
-            <summary className="font-semibold">Cleaning</summary>
-            {cleaningLinks.map((l) => (
-              <a key={l.name} href={l.href} onClick={closeAll} className="block pl-3 py-1 text-sm">
-                {l.name}
-              </a>
-            ))}
+            <summary className="font-semibold py-2 cursor-pointer">Cleaning</summary>
+            <div className="flex flex-col pl-3">
+              {cleaningLinks.map((l) => (
+                <a key={l.name} href={l.href} onClick={closeAll} className="block py-1.5 text-sm">
+                  {l.name}
+                </a>
+              ))}
+            </div>
           </details>
 
           <details>
-            <summary className="font-semibold">Fumigation</summary>
-            {fumigationLinks.map((l) => (
-              <a key={l.name} href={l.href} onClick={closeAll} className="block pl-3 py-1 text-sm">
-                {l.name}
-              </a>
-            ))}
+            <summary className="font-semibold py-2 cursor-pointer">Fumigation</summary>
+            <div className="flex flex-col pl-3">
+              {fumigationLinks.map((l) => (
+                <a key={l.name} href={l.href} onClick={closeAll} className="block py-1.5 text-sm">
+                  {l.name}
+                </a>
+              ))}
+            </div>
           </details>
 
-          <a href="/blog">Blog</a>
-          <a href="/gallery">Gallery</a>
-          <a href="/contact">Contact</a>
+          <a href="/landscaping" onClick={closeAll} className="block py-2 font-medium">Landscaping</a>
+          <a href="/blog" onClick={closeAll} className="block py-2 font-medium">Blog</a>
+          <a href="/gallery" onClick={closeAll} className="block py-2 font-medium">Gallery</a>
+          <a href="/contact" onClick={closeAll} className="block py-2 font-medium">Contact</a>
 
           <a
             href="https://wa.me/254759993502"
-            className="block bg-green-500 text-white text-center py-3 rounded-xl"
+            className="block bg-green-500 text-white text-center py-3 rounded-xl font-semibold"
           >
             WhatsApp
           </a>

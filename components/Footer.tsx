@@ -45,7 +45,7 @@ export default function Footer() {
           </p>
 
           <p className="mt-6 text-xs text-slate-400">
-            © 2026 Glanz Facility Services. All rights reserved.
+            © 2027 Glanz Facility Services. All rights reserved.
           </p>
         </div>
 
@@ -127,7 +127,7 @@ export default function Footer() {
       {/* BOTTOM BAR */}
       <div className="border-t border-slate-800">
         <div className="mx-auto max-w-7xl px-6 py-6 text-center text-xs text-slate-400">
-          Built with care for clean spaces across Kenya — Glanz Facility Services Ltd © 2026
+          Built with care for clean spaces across Kenya — Glanz Facility Services Ltd © 2027
         </div>
       </div>
 
